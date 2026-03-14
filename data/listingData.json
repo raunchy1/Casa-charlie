@@ -1,0 +1,334 @@
+{
+  "title": "Casa Charlie",
+  "subtitle": "Luxury Sea View Villa in Costa Smeralda",
+  "tagline": "Where the Mediterranean meets quiet luxury",
+  "location": {
+    "address": "Costa Smeralda",
+    "city": "Porto Cervo",
+    "region": "Sardinia",
+    "country": "Italy",
+    "countryCode": "IT",
+    "coordinates": {
+      "lat": 41.1334,
+      "lng": 9.5358
+    },
+    "mapUrl": "https://maps.google.com/?q=Porto+Cervo+Sardinia+Italy"
+  },
+  "airbnbUrl": "https://www.airbnb.it/rooms/1618165671865799111",
+  "description": {
+    "short": "An exceptional sea-view villa nestled in the heart of Costa Smeralda, where stone meets sea and every morning begins with the scent of salt air and wildflowers.",
+    "full": "Casa Charlie is a meticulously restored Mediterranean villa perched above the turquoise waters of Costa Smeralda. With panoramic sea views, a private infinity pool, and interiors that blend authentic Sardinian craftsmanship with contemporary luxury, this is a place designed for those who seek beauty in slowness.\n\nThe villa sleeps up to 6 guests across three elegant bedrooms, each thoughtfully designed with linen sheets, natural stone finishes, and generous windows that frame the Sardinian sky. Wake to the sound of cicadas and the distant shimmer of the sea. Spend your days between the private terrace and the local beaches — La Celvia, Capriccioli, and the legendary Spiaggia del Principe are all within reach.\n\nIn the evenings, gather around the outdoor dining table as the sun sets over the Tyrrhenian Sea, the sky shifting from gold to deep violet. The kitchen is fully equipped for long lunches, and a curated wine selection from Sardinian estates is available on request.\n\nCasa Charlie is your home in Sardinia — unhurried, beautiful, and entirely yours.",
+    "house": "The villa features an open-plan living and dining area with high ceilings and original stone floors. The fully equipped kitchen opens onto a shaded outdoor dining terrace. Three bedrooms — two doubles and one twin — are arranged across two floors, each with en-suite or private access to shared bathrooms. The master suite occupies the upper level with a private balcony and unobstructed sea view.",
+    "neighborhood": "Situated in the legendary Costa Smeralda, Porto Cervo is one of the most exclusive seaside destinations in the Mediterranean. The villa is a 5-minute drive from the village center, where you'll find boutiques, restaurants, and the famous Porto Cervo Marina. The area's beaches are among the most beautiful in Europe — white sand, clear emerald water, and a sense of timeless Sardinian elegance."
+  },
+  "rooms": {
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "maxGuests": 6,
+    "bedroomDetails": [
+      {
+        "name": "Master Suite",
+        "description": "Upper floor sea-view suite with king bed, en-suite bathroom, and private balcony",
+        "bedType": "King",
+        "floor": 2
+      },
+      {
+        "name": "Garden Room",
+        "description": "Ground floor double room with garden access and rainfall shower",
+        "bedType": "Queen",
+        "floor": 1
+      },
+      {
+        "name": "Twin Room",
+        "description": "Bright twin room ideal for children or travel companions, shares bathroom",
+        "bedType": "Twin",
+        "floor": 1
+      }
+    ]
+  },
+  "amenities": [
+    { "id": "wifi", "name": "High-Speed WiFi", "category": "technology", "icon": "Wifi" },
+    { "id": "ac", "name": "Air Conditioning", "category": "comfort", "icon": "Wind" },
+    { "id": "pool", "name": "Private Pool", "category": "outdoor", "icon": "Waves" },
+    { "id": "sea-view", "name": "Panoramic Sea View", "category": "view", "icon": "Eye" },
+    { "id": "terrace", "name": "Private Terrace", "category": "outdoor", "icon": "Sun" },
+    { "id": "kitchen", "name": "Fully Equipped Kitchen", "category": "kitchen", "icon": "UtensilsCrossed" },
+    { "id": "parking", "name": "Private Parking", "category": "transport", "icon": "Car" },
+    { "id": "coffee", "name": "Espresso Machine", "category": "kitchen", "icon": "Coffee" },
+    { "id": "washer", "name": "Washing Machine", "category": "laundry", "icon": "WashingMachine" },
+    { "id": "bbq", "name": "Outdoor BBQ", "category": "outdoor", "icon": "Flame" },
+    { "id": "dining", "name": "Outdoor Dining", "category": "outdoor", "icon": "ChefHat" },
+    { "id": "tv", "name": "Smart TV", "category": "technology", "icon": "Tv" },
+    { "id": "linens", "name": "Premium Linens", "category": "comfort", "icon": "BedDouble" },
+    { "id": "towels", "name": "Pool Towels", "category": "comfort", "icon": "Shirt" },
+    { "id": "safe", "name": "In-Room Safe", "category": "security", "icon": "Lock" },
+    { "id": "iron", "name": "Iron & Board", "category": "laundry", "icon": "Zap" },
+    { "id": "hair-dryer", "name": "Hair Dryer", "category": "bathroom", "icon": "Wind" },
+    { "id": "garden", "name": "Private Garden", "category": "outdoor", "icon": "Leaf" }
+  ],
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1920&q=85",
+    "gallery": [
+      {
+        "id": 1,
+        "url": "https://images.unsplash.com/photo-1600596542815-0c79b5b31d71?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Villa terrace with sea view",
+        "category": "terrace"
+      },
+      {
+        "id": 2,
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Villa exterior at golden hour",
+        "category": "exterior"
+      },
+      {
+        "id": 3,
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Infinity pool overlooking the sea",
+        "category": "pool"
+      },
+      {
+        "id": 4,
+        "url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Master bedroom with sea view",
+        "category": "bedroom"
+      },
+      {
+        "id": 5,
+        "url": "https://images.unsplash.com/photo-1586023492125-27264b0a1d0c?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Elegant living room",
+        "category": "living"
+      },
+      {
+        "id": 6,
+        "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Modern kitchen",
+        "category": "kitchen"
+      },
+      {
+        "id": 7,
+        "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Luxury bathroom",
+        "category": "bathroom"
+      },
+      {
+        "id": 8,
+        "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Sardinian coastline",
+        "category": "view"
+      },
+      {
+        "id": 9,
+        "url": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Villa garden and pool area",
+        "category": "outdoor"
+      },
+      {
+        "id": 10,
+        "url": "https://images.unsplash.com/photo-1560185007-cde9fbd2b5b1?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Second bedroom",
+        "category": "bedroom"
+      },
+      {
+        "id": 11,
+        "url": "https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Outdoor dining terrace at sunset",
+        "category": "terrace"
+      },
+      {
+        "id": 12,
+        "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=85",
+        "alt": "Nearby beach",
+        "category": "beach"
+      }
+    ]
+  },
+  "pricing": {
+    "currency": "EUR",
+    "symbol": "€",
+    "basePrice": 450,
+    "cleaningFee": 120,
+    "serviceFee": 45,
+    "minimumNights": 3,
+    "weekendSurcharge": 1.2,
+    "seasonalPricing": [
+      { "season": "Low Season", "months": [1, 2, 3, 11, 12], "price": 320 },
+      { "season": "Mid Season", "months": [4, 5, 6, 9, 10], "price": 420 },
+      { "season": "High Season", "months": [7, 8], "price": 590 }
+    ]
+  },
+  "host": {
+    "name": "Marco",
+    "firstName": "Marco",
+    "lastName": "Delias",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+    "description": "Ciao! I'm Marco, a Sardinian born and raised in Porto Cervo. Casa Charlie has been in my family for three generations, and I've spent years restoring it to its current state while preserving its authentic Mediterranean soul. I love sharing this place with guests who appreciate slow mornings, good wine, and the magic of the Sardinian coast. I'm always available to suggest the best hidden beaches, local restaurants, and boat rental providers — I want your stay to feel like you're living here, not just visiting.",
+    "rating": 4.97,
+    "reviewCount": 86,
+    "isSuperhost": true,
+    "memberSince": "2019",
+    "responseRate": "100%",
+    "responseTime": "within an hour",
+    "languages": ["Italian", "English", "French"]
+  },
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Sophie L.",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "August 2024",
+      "text": "Casa Charlie exceeded every expectation. The view from the terrace at sunrise is something I'll never forget. Marco was incredibly thoughtful — he left us a bottle of local Vermentino and a handwritten note with restaurant recommendations. Pure magic.",
+      "location": "Paris, France"
+    },
+    {
+      "id": 2,
+      "name": "James & Emily T.",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "July 2024",
+      "text": "We've stayed in many luxury villas across Europe, but Casa Charlie has a special quality — it feels lived-in and loved. The pool, the views, the comfortable beds… everything is perfect. We're already planning to come back next summer.",
+      "location": "London, UK"
+    },
+    {
+      "id": 3,
+      "name": "Isabella M.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "June 2024",
+      "text": "Marco is the kind of host who makes you feel at home immediately. The villa is immaculate, beautifully styled, and the location is unbeatable. We visited four beaches recommended by Marco and each one was more stunning than the last.",
+      "location": "Milan, Italy"
+    },
+    {
+      "id": 4,
+      "name": "Henrik S.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "September 2024",
+      "text": "Absolutely stunning property. We came for a week of remote work and rest — the WiFi is fast, the terrace is perfect for working with a view, and the evenings around the outdoor table were unforgettable. Sardinia is magical and this villa does it justice.",
+      "location": "Stockholm, Sweden"
+    },
+    {
+      "id": 5,
+      "name": "Claire & Antoine D.",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "August 2024",
+      "text": "We celebrated our anniversary here and it was the best decision we ever made. The master bedroom view, the candlelit terrace, the silence broken only by the sea — Casa Charlie is a place you dream about long after you leave.",
+      "location": "Lyon, France"
+    },
+    {
+      "id": 6,
+      "name": "Tom & Sarah W.",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "July 2024",
+      "text": "With three young children, we needed a villa that was both luxurious and practical. Casa Charlie delivered on both fronts. The pool is safe and spacious, the kitchen is well-stocked, and Marco arranged a local babysitter for us. An outstanding family holiday.",
+      "location": "Amsterdam, Netherlands"
+    },
+    {
+      "id": 7,
+      "name": "Valentina R.",
+      "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "June 2024",
+      "text": "As a photographer, I'm always looking for beautiful light. Casa Charlie has it in abundance — morning light on the stone walls, afternoon gold on the water, sunset from the terrace. I've been recommending this place to every creative person I know.",
+      "location": "Barcelona, Spain"
+    },
+    {
+      "id": 8,
+      "name": "Daniel K.",
+      "avatar": "https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "May 2024",
+      "text": "The villa is everything the photos suggest and more. The off-season in Sardinia is genuinely magical — quiet, warm, and unhurried. Marco provided us with a list of local producers and restaurants that most tourists never find. A completely authentic experience.",
+      "location": "Zurich, Switzerland"
+    },
+    {
+      "id": 9,
+      "name": "Priya & Rahul N.",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "October 2024",
+      "text": "We visited in October and the villa was perfect for a slower pace. The weather was still beautiful, the beaches empty, and the villa cozy and comfortable. Marco checked in regularly to make sure everything was perfect. Truly superb hosting.",
+      "location": "London, UK"
+    },
+    {
+      "id": 10,
+      "name": "Lukas B.",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80",
+      "rating": 5,
+      "date": "August 2024",
+      "text": "One of the most beautiful places I've ever stayed. The architectural details, the views, the absolute silence at night under a sky full of stars — Casa Charlie is a place that restores you. I arrived tired and left transformed.",
+      "location": "Munich, Germany"
+    }
+  ],
+  "explore": {
+    "beaches": [
+      {
+        "name": "Spiaggia del Principe",
+        "distance": "8 min drive",
+        "description": "One of Sardinia's most celebrated beaches — pristine white sand and emerald water sheltered by granite rocks.",
+        "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "name": "La Celvia Beach",
+        "distance": "5 min drive",
+        "description": "A hidden gem beloved by locals, accessible via a short forest trail. Turquoise water and rare crowds.",
+        "image": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "name": "Capriccioli Beach",
+        "distance": "10 min drive",
+        "description": "A wide crescent bay with some of the clearest snorkeling water in the Costa Smeralda.",
+        "image": "https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Boat Tours",
+        "description": "Explore hidden sea caves and secluded beaches accessible only by sea. Half-day and full-day tours available.",
+        "icon": "Anchor"
+      },
+      {
+        "name": "Wine Tasting",
+        "description": "Visit local cantinas producing Vermentino and Cannonau — Sardinia's signature wines — in the surrounding hills.",
+        "icon": "Wine"
+      },
+      {
+        "name": "Local Markets",
+        "description": "The weekly farmers market in Porto Cervo offers fresh seafood, artisan cheeses, and wild honey.",
+        "icon": "ShoppingBag"
+      },
+      {
+        "name": "Hiking & Nature",
+        "description": "Trail through the juniper forests and granite formations of the Costa Smeralda natural reserve.",
+        "icon": "TreePine"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Ristorante Il Pescatore",
+        "description": "Family-run trattoria serving the freshest local catch. Try the bottarga pasta.",
+        "distance": "12 min drive"
+      },
+      {
+        "name": "Gianni Pedrinelli",
+        "description": "Legendary Porto Cervo institution for grilled fish and wine, right on the marina.",
+        "distance": "8 min drive"
+      },
+      {
+        "name": "La Terrazza",
+        "description": "Romantic hilltop restaurant with sunset views and an outstanding Sardinian menu.",
+        "distance": "15 min drive"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Casa Charlie – Luxury Sea View Villa in Costa Smeralda, Sardinia",
+    "description": "Book Casa Charlie: a stunning 3-bedroom luxury villa with private pool, panoramic sea views, and access to Sardinia's most beautiful beaches. Sleeps up to 6.",
+    "keywords": ["Sardinia villa rental", "Costa Smeralda luxury villa", "Porto Cervo holiday rental", "sea view villa Sardinia", "private pool villa Italy"],
+    "ogImage": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=85"
+  }
+}

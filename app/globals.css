@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-playfair: 'Playfair Display', 'Georgia', serif;
+    --font-inter: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-sand text-ocean font-sans;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::selection {
+    @apply bg-ocean text-sand;
+  }
+}
+
+@layer components {
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-ocean text-sand px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:bg-ocean-light active:scale-95;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-ocean text-ocean px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:bg-ocean hover:text-sand active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 text-ocean px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:text-sunset active:scale-95;
+  }
+
+  .section-title {
+    @apply font-serif text-display-md text-ocean leading-tight;
+  }
+
+  .section-subtitle {
+    @apply font-sans text-stone text-base leading-relaxed tracking-wide;
+  }
+
+  .card-hover {
+    @apply transition-all duration-400 hover:-translate-y-1 hover:shadow-luxury-lg;
+  }
+
+  .image-zoom {
+    @apply overflow-hidden;
+  }
+
+  .image-zoom img {
+    @apply transition-transform duration-700 ease-out;
+  }
+
+  .image-zoom:hover img {
+    @apply scale-105;
+  }
+
+  .divider {
+    @apply w-12 h-px bg-sunset my-6;
+  }
+
+  .nav-link {
+    @apply text-sm tracking-widest uppercase font-medium transition-colors duration-200;
+  }
+
+  .input-luxury {
+    @apply w-full bg-white border border-sand-dark text-ocean px-4 py-3 text-sm placeholder-stone focus:outline-none focus:border-ocean transition-colors duration-200;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+
+  .bg-blur {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-sand;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-ocean rounded-full;
+}
+
+/* React DatePicker custom styles */
+.react-datepicker {
+  font-family: var(--font-inter) !important;
+  border: 1px solid #E9E2D8 !important;
+  border-radius: 0 !important;
+  box-shadow: 0 8px 48px rgba(28, 61, 90, 0.12) !important;
+}
+
+.react-datepicker__header {
+  background-color: #F6F3EF !important;
+  border-bottom: 1px solid #E9E2D8 !important;
+}
+
+.react-datepicker__current-month {
+  color: #1C3D5A !important;
+  font-weight: 600 !important;
+  font-size: 0.875rem !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--in-range {
+  background-color: #1C3D5A !important;
+  color: #F6F3EF !important;
+}
+
+.react-datepicker__day--in-selecting-range {
+  background-color: #2A5880 !important;
+  color: #F6F3EF !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: #E9E2D8 !important;
+  border-radius: 0 !important;
+}
+
+.react-datepicker__day--selected {
+  border-radius: 0 !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #1C3D5A !important;
+}
