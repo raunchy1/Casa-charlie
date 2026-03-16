@@ -12,11 +12,15 @@
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   body {
     @apply bg-sand text-ocean font-sans;
     font-feature-settings: 'kern' 1, 'liga' 1;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
   }
 
   * {
@@ -34,15 +38,21 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 bg-ocean text-sand px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:bg-ocean-light active:scale-95;
+    @apply inline-flex items-center justify-center gap-2 bg-ocean text-sand px-6 py-3 text-sm font-semibold uppercase transition-all duration-300 hover:bg-ocean-light active:scale-95;
+    font-family: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+    letter-spacing: 0.06em;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 border border-ocean text-ocean px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:bg-ocean hover:text-sand active:scale-95;
+    @apply inline-flex items-center justify-center gap-2 border border-ocean text-ocean px-6 py-3 text-sm font-semibold uppercase transition-all duration-300 hover:bg-ocean hover:text-sand active:scale-95;
+    font-family: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+    letter-spacing: 0.06em;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 text-ocean px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:text-sunset active:scale-95;
+    @apply inline-flex items-center justify-center gap-2 text-ocean px-6 py-3 text-sm font-semibold uppercase transition-all duration-300 hover:text-sunset active:scale-95;
+    font-family: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+    letter-spacing: 0.06em;
   }
 
   .section-title {
@@ -74,11 +84,23 @@
   }
 
   .nav-link {
-    @apply text-sm tracking-widest uppercase font-medium transition-colors duration-200;
+    @apply text-sm uppercase font-medium transition-colors duration-200;
+    font-family: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+    letter-spacing: 0.08em;
   }
 
   .input-luxury {
     @apply w-full bg-white border border-sand-dark text-ocean px-4 py-3 text-sm placeholder-stone focus:outline-none focus:border-ocean transition-colors duration-200;
+    font-family: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+  }
+
+  .hero-title {
+    font-family: 'Canela', 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    font-size: clamp(42px, 7vw, 96px);
+    text-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
   }
 }
 

@@ -129,13 +129,13 @@ export default function Navbar() {
           </button>
         </div>
 
-        <div className="flex-1 flex flex-col justify-center px-8 gap-8">
+        <div className="flex-1 flex flex-col justify-center px-6 gap-5">
           {navLinks.map((link, i) => (
             <Link
               key={link.href}
               href={link.href}
               className={clsx(
-                'font-serif text-display-sm text-ocean transition-colors duration-200 hover:text-sunset',
+                'font-serif text-2xl sm:text-display-sm text-ocean transition-colors duration-200 hover:text-sunset',
                 'opacity-0 animate-fade-up',
                 isMobileOpen ? 'opacity-100' : ''
               )}

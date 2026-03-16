@@ -29,7 +29,7 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
 
   if (isSidebar) {
     return (
-      <div className="bg-white border border-sand-dark shadow-luxury p-6 sticky top-24">
+      <div className="bg-white border border-sand-dark shadow-luxury p-6 lg:sticky top-24">
         <div className="mb-4">
           <span className="font-serif text-2xl text-ocean">€450</span>
           <span className="text-stone text-sm"> / notte</span>
@@ -187,7 +187,7 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
             </button>
           </div>
           {showGuestPicker && (
-            <div className="absolute left-0 top-full mt-2 z-20 bg-white border border-sand-dark shadow-luxury-lg p-5 min-w-[200px]">
+            <div className="absolute left-0 right-0 sm:right-auto sm:min-w-[200px] top-full mt-2 z-20 bg-white border border-sand-dark shadow-luxury-lg p-5">
               <div className="flex items-center justify-between gap-6">
                 <div>
                   <p className="text-sm font-medium text-ocean">Ospiti</p>
@@ -213,10 +213,10 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
         <div className="px-2 py-2 flex items-center">
           <button
             onClick={handleSearch}
-            className="bg-ocean text-sand hover:bg-ocean-light transition-colors duration-200 flex items-center gap-2 px-6 py-3 text-xs font-medium tracking-widest uppercase whitespace-nowrap"
+            className="bg-ocean text-sand hover:bg-ocean-light transition-colors duration-200 flex items-center gap-2 px-4 sm:px-6 py-3 text-xs font-medium tracking-widest uppercase whitespace-nowrap"
           >
             <Search size={14} />
-            <span>Verifica disponibilità</span>
+            <span className="hidden sm:inline">Verifica disponibilità</span>
           </button>
         </div>
       </div>

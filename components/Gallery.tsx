@@ -18,17 +18,15 @@ interface GalleryProps {
 }
 
 const categoryLabels: Record<string, string> = {
-  all: 'All',
-  exterior: 'Exterior',
-  terrace: 'Terrace',
-  pool: 'Pool',
-  bedroom: 'Bedrooms',
-  living: 'Living Areas',
-  kitchen: 'Kitchen',
-  bathroom: 'Bathrooms',
-  view: 'Views',
-  outdoor: 'Outdoor',
-  beach: 'Nearby',
+  all: 'Tutte',
+  terrazza: 'Terrazza',
+  camera: 'Camera',
+  soggiorno: 'Soggiorno',
+  cucina: 'Cucina',
+  cameretta: 'Cameretta',
+  bagno: 'Bagno',
+  vista: 'Vista',
+  ingresso: 'Ingresso',
 }
 
 export default function Gallery({ images, variant = 'grid' }: GalleryProps) {
@@ -65,7 +63,7 @@ export default function Gallery({ images, variant = 'grid' }: GalleryProps) {
 
       {/* Gallery Grid */}
       {variant === 'masonry' ? (
-        <div className="columns-2 md:columns-3 gap-4 space-y-4">
+        <div className="columns-1 sm:columns-2 md:columns-3 gap-4 space-y-4">
           {filtered.map((image, index) => (
             <div
               key={image.id}
@@ -89,7 +87,28 @@ export default function Gallery({ images, variant = 'grid' }: GalleryProps) {
           ))}
         </div>
       ) : variant === 'featured' ? (
-        <div className="grid grid-cols-4 grid-rows-2 gap-3 h-[560px]">
+        <>
+          {/* Mobile: simple 2-col grid */}
+          <div className="sm:hidden grid grid-cols-2 gap-2">
+            {filtered.slice(0, 4).map((image, index) => (
+              <div
+                key={image.id}
+                className="relative aspect-[4/3] overflow-hidden cursor-pointer group"
+                onClick={() => openLightbox(index)}
+              >
+                <Image
+                  src={image.url}
+                  alt={image.alt}
+                  fill
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  sizes="50vw"
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                />
+              </div>
+            ))}
+          </div>
+          {/* Desktop: featured layout */}
+          <div className="hidden sm:grid grid-cols-4 grid-rows-2 gap-3 h-[560px]">
           {filtered.slice(0, 5).map((image, index) => (
             <div
               key={image.id}
@@ -114,13 +133,14 @@ export default function Gallery({ images, variant = 'grid' }: GalleryProps) {
                 <div className="absolute inset-0 bg-ocean/60 flex items-center justify-center">
                   <div className="text-center text-white">
                     <p className="text-2xl font-serif">+{filtered.length - 5}</p>
-                    <p className="text-xs tracking-widest uppercase mt-1">more photos</p>
+                    <p className="text-xs tracking-widest uppercase mt-1">altre foto</p>
                   </div>
                 </div>
               )}
             </div>
           ))}
-        </div>
+          </div>
+        </>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {filtered.map((image, index) => (
@@ -178,7 +198,7 @@ export default function Gallery({ images, variant = 'grid' }: GalleryProps) {
 
           {/* Image */}
           <div
-            className="relative max-w-5xl max-h-[85vh] w-full mx-16"
+            className="relative max-w-5xl max-h-[85vh] w-full mx-2 sm:mx-16"
             onClick={(e) => e.stopPropagation()}
           >
             <Image

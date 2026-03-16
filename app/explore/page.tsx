@@ -15,7 +15,7 @@ export default function ExplorePage() {
       <section className="relative h-[50vh] min-h-[360px] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1920&q=85"
+            src="/images/ivan-ragozin-G5MRCi0qRog-unsplash.jpg"
             alt="Sardinia coastline"
             fill
             priority
@@ -26,7 +26,7 @@ export default function ExplorePage() {
         </div>
         <div className="relative z-10 container-luxury pb-16">
           <p className="text-xs font-medium tracking-widest uppercase text-white/70 mb-3">La tua destinazione</p>
-          <h1 className="font-serif text-display-lg lg:text-display-xl text-white">Esplora la Sardegna</h1>
+          <h1 className="font-serif text-2xl sm:text-display-lg lg:text-display-xl text-white">Esplora la Sardegna</h1>
           <p className="text-white/80 text-lg mt-2 max-w-lg">
             Costa Rei e dintorni — spiagge, gommoni, mare cristallino e natura selvaggia.
           </p>

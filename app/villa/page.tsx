@@ -33,8 +33,8 @@ export default function VillaPage() {
             <MapPin size={12} />
             <span>{listingData.location.city}, {listingData.location.region}</span>
           </div>
-          <h1 className="font-serif text-display-lg lg:text-display-xl text-white">{listingData.title}</h1>
-          <p className="text-white/80 text-lg mt-2">{listingData.subtitle}</p>
+          <h1 className="font-serif text-2xl sm:text-display-lg lg:text-display-xl text-white">{listingData.title}</h1>
+          <p className="text-white/80 text-sm sm:text-lg mt-2">{listingData.subtitle}</p>
         </div>
       </section>
 
@@ -48,7 +48,7 @@ export default function VillaPage() {
               { icon: Users, value: listingData.rooms.maxGuests, label: 'Ospiti max' },
               { icon: Waves, value: '300m', label: 'Dalla spiaggia' },
             ].map(({ icon: Icon, value, label }) => (
-              <div key={label} className="flex items-center gap-4 py-6 px-8">
+              <div key={label} className="flex items-center gap-3 py-4 px-4 sm:py-6 sm:px-8">
                 <Icon size={20} className="text-sunset flex-shrink-0" />
                 <div>
                   <p className="font-serif text-2xl text-ocean leading-none">{value}</p>

@@ -27,12 +27,12 @@ export default function HomePage() {
       <Hero />
 
       {/* Editorial Section */}
-      <section className="py-24 lg:py-32">
+      <section className="py-16 sm:py-24 lg:py-32">
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Costa Rei, Sardegna</p>
-              <h2 className="font-serif text-display-md lg:text-display-lg text-ocean mb-6 text-balance">
+              <h2 className="font-serif text-2xl sm:text-display-md lg:text-display-lg text-ocean mb-6 text-balance">
                 La tua vacanza<br />all'insegna della tranquillità
               </h2>
               <div className="divider" />
@@ -58,7 +58,7 @@ export default function HomePage() {
                 />
               </div>
               {/* Floating card */}
-              <div className="absolute -bottom-6 -left-6 bg-white shadow-luxury-lg p-6 max-w-[200px]">
+              <div className="absolute bottom-4 left-4 sm:-bottom-6 sm:-left-6 bg-white shadow-luxury-lg p-4 sm:p-6 max-w-[170px] sm:max-w-[200px]">
                 <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Superhost</p>
                 <div className="flex items-center gap-1 mb-1">
                   {[...Array(5)].map((_, i) => (
@@ -88,7 +88,7 @@ export default function HomePage() {
       </section>
 
       {/* Gallery Preview */}
-      <section className="py-24 lg:py-32">
+      <section className="py-16 sm:py-24 lg:py-32">
         <div className="container-luxury">
           <div className="flex items-end justify-between mb-12">
             <div>
@@ -111,7 +111,7 @@ export default function HomePage() {
       </section>
 
       {/* About Section */}
-      <section className="bg-ocean py-24 lg:py-32">
+      <section className="bg-ocean py-16 sm:py-24 lg:py-32">
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="relative">
@@ -148,7 +148,7 @@ export default function HomePage() {
 
             <div className="text-sand">
               <p className="text-xs font-medium tracking-widest uppercase text-sand/50 mb-4">La Casa</p>
-              <h2 className="font-serif text-display-md text-sand mb-6">
+              <h2 className="font-serif text-2xl sm:text-display-md text-sand mb-6">
                 Pensata per vivere lentamente
               </h2>
               <div className="w-12 h-px bg-sunset mb-8" />
@@ -172,12 +172,12 @@ export default function HomePage() {
       </section>
 
       {/* Amenities Preview */}
-      <section className="py-24 lg:py-32">
+      <section className="py-16 sm:py-24 lg:py-32">
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
-              <h2 className="font-serif text-display-md text-ocean mb-6">Tutto quello che ti serve</h2>
+              <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">Tutto quello che ti serve</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed mb-8">
                 Casa Charlie è dotata di tutto il necessario per una vacanza perfetta: WiFi dedicato, aria condizionata, cucina completamente attrezzata, BBQ sul terrazzo, lenzuola e asciugamani inclusi.
@@ -202,12 +202,12 @@ export default function HomePage() {
       </section>
 
       {/* Reviews */}
-      <section id="reviews" className="bg-sand-dark py-24 lg:py-32">
+      <section id="reviews" className="bg-sand-dark py-16 sm:py-24 lg:py-32">
         <div className="container-luxury">
           <div className="flex items-end justify-between mb-12">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">Recensioni degli ospiti</p>
-              <h2 className="font-serif text-display-md text-ocean">
+              <h2 className="font-serif text-2xl sm:text-display-md text-ocean">
                 Cosa dicono i nostri ospiti
               </h2>
               <div className="flex items-center gap-3 mt-4">
@@ -238,12 +238,12 @@ export default function HomePage() {
       </section>
 
       {/* Host Section */}
-      <section className="py-24 lg:py-32">
+      <section className="py-16 sm:py-24 lg:py-32">
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Il tuo host</p>
-              <h2 className="font-serif text-display-md text-ocean mb-6">Chi siamo</h2>
+              <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">Chi siamo</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed">
                 Benvenuti a Casa Charlie! Siamo sempre disponibili per consigli su spiagge, ristoranti, gite in barca e tutto ciò che rende speciale una vacanza a Costa Rei. La nostra priorità è che vi sentiate a casa.

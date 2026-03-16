@@ -16,7 +16,7 @@ export default function AmenitiesPage() {
       <section className="pt-32 pb-16 bg-white border-b border-sand-dark">
         <div className="container-luxury">
           <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
-          <h1 className="font-serif text-display-lg text-ocean mb-4">Servizi</h1>
+          <h1 className="font-serif text-2xl sm:text-display-lg text-ocean mb-4">Servizi</h1>
           <p className="text-stone max-w-xl text-sm leading-relaxed">
             Casa Charlie è completamente attrezzata per un soggiorno confortevole e senza pensieri. Dal terrazzo con BBQ alla macchina del caffè, ogni dettaglio è stato curato.
           </p>
@@ -36,7 +36,7 @@ export default function AmenitiesPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Regole</p>
-              <h2 className="font-serif text-display-sm text-ocean mb-6">Regole della casa</h2>
+              <h2 className="font-serif text-xl sm:text-display-sm text-ocean mb-6">Regole della casa</h2>
             </div>
             <div className="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
               <div>
@@ -86,7 +86,7 @@ export default function AmenitiesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Prezzi</p>
-              <h2 className="font-serif text-display-sm text-ocean mb-6">Tariffe</h2>
+              <h2 className="font-serif text-xl sm:text-display-sm text-ocean mb-6">Tariffe</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed mb-8">
                 Le tariffe variano in base alla stagione. Tutti i prezzi sono in Euro e includono le pulizie finali. Nessun costo nascosto.

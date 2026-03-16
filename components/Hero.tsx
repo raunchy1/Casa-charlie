@@ -36,32 +36,32 @@ export default function Hero() {
         </div>
 
         {/* Title */}
-        <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white leading-none tracking-tight mb-4 animate-fade-up">
+        <h1 className="hero-title text-white mb-4 animate-fade-up">
           {listingData.title}
         </h1>
 
         {/* Tagline */}
-        <p className="text-white/80 text-lg sm:text-xl max-w-xl mx-auto mb-10 font-light leading-relaxed animate-fade-up animate-delay-200">
+        <p className="text-white/85 text-lg sm:text-xl max-w-xl mx-auto mb-10 font-normal leading-relaxed tracking-wide animate-fade-up animate-delay-200">
           {listingData.tagline}
         </p>
 
         {/* Stats Row */}
-        <div className="flex items-center justify-center gap-8 text-white/70 text-xs tracking-widest uppercase mb-12 animate-fade-up animate-delay-300">
+        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 sm:gap-x-8 text-white/70 text-xs tracking-widest uppercase mb-12 animate-fade-up animate-delay-300">
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.bedrooms}</span>
             <span>Camere</span>
           </div>
-          <div className="w-px h-4 bg-white/20" />
+          <div className="hidden sm:block w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.bathrooms}</span>
             <span>Bagno</span>
           </div>
-          <div className="w-px h-4 bg-white/20" />
+          <div className="hidden sm:block w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.maxGuests}</span>
             <span>Ospiti</span>
           </div>
-          <div className="w-px h-4 bg-white/20" />
+          <div className="hidden sm:block w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">★ {listingData.host.rating}</span>
             <span>Rating</span>

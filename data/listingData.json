@@ -48,27 +48,117 @@
     ]
   },
   "amenities": [
-    { "id": "wifi", "name": "WiFi dedicato", "category": "technology", "icon": "Wifi" },
-    { "id": "ac", "name": "Aria condizionata", "category": "comfort", "icon": "Wind" },
-    { "id": "smart-tv", "name": "Smart TV", "category": "technology", "icon": "Tv" },
-    { "id": "sea-view", "name": "Vista mare", "category": "view", "icon": "Eye" },
-    { "id": "terrace", "name": "Terrazzo con BBQ", "category": "outdoor", "icon": "Sun" },
-    { "id": "kitchen", "name": "Cucina completamente attrezzata", "category": "kitchen", "icon": "UtensilsCrossed" },
-    { "id": "parking", "name": "Parcheggio riservato", "category": "transport", "icon": "Car" },
-    { "id": "coffee", "name": "Macchina caffè a capsule", "category": "kitchen", "icon": "Coffee" },
-    { "id": "washer", "name": "Lavatrice", "category": "laundry", "icon": "WashingMachine" },
-    { "id": "bbq", "name": "BBQ esterno", "category": "outdoor", "icon": "Flame" },
-    { "id": "garden", "name": "Giardino privato con doccia", "category": "outdoor", "icon": "Leaf" },
-    { "id": "bluetooth", "name": "Cassa Bluetooth", "category": "technology", "icon": "Music" },
-    { "id": "linens", "name": "Lenzuola e asciugamani inclusi", "category": "comfort", "icon": "BedDouble" },
-    { "id": "safe", "name": "Cassaforte in camera", "category": "security", "icon": "Lock" },
-    { "id": "microwave", "name": "Forno a microonde", "category": "kitchen", "icon": "Zap" },
-    { "id": "fridge", "name": "Frigorifero e congelatore", "category": "kitchen", "icon": "Zap" },
-    { "id": "crib", "name": "Culla disponibile su richiesta", "category": "comfort", "icon": "BedDouble" },
-    { "id": "tennis", "name": "Racchette da tennis su richiesta", "category": "outdoor", "icon": "Sun" }
+    {
+      "id": "wifi",
+      "name": "WiFi dedicato",
+      "category": "technology",
+      "icon": "Wifi"
+    },
+    {
+      "id": "ac",
+      "name": "Aria condizionata",
+      "category": "comfort",
+      "icon": "Wind"
+    },
+    {
+      "id": "smart-tv",
+      "name": "Smart TV",
+      "category": "technology",
+      "icon": "Tv"
+    },
+    {
+      "id": "sea-view",
+      "name": "Vista mare",
+      "category": "view",
+      "icon": "Eye"
+    },
+    {
+      "id": "terrace",
+      "name": "Terrazzo con BBQ",
+      "category": "outdoor",
+      "icon": "Sun"
+    },
+    {
+      "id": "kitchen",
+      "name": "Cucina completamente attrezzata",
+      "category": "kitchen",
+      "icon": "UtensilsCrossed"
+    },
+    {
+      "id": "parking",
+      "name": "Parcheggio riservato",
+      "category": "transport",
+      "icon": "Car"
+    },
+    {
+      "id": "coffee",
+      "name": "Macchina caffè a capsule",
+      "category": "kitchen",
+      "icon": "Coffee"
+    },
+    {
+      "id": "washer",
+      "name": "Lavatrice",
+      "category": "laundry",
+      "icon": "WashingMachine"
+    },
+    {
+      "id": "bbq",
+      "name": "BBQ esterno",
+      "category": "outdoor",
+      "icon": "Flame"
+    },
+    {
+      "id": "garden",
+      "name": "Giardino privato con doccia",
+      "category": "outdoor",
+      "icon": "Leaf"
+    },
+    {
+      "id": "bluetooth",
+      "name": "Cassa Bluetooth",
+      "category": "technology",
+      "icon": "Music"
+    },
+    {
+      "id": "linens",
+      "name": "Lenzuola e asciugamani inclusi",
+      "category": "comfort",
+      "icon": "BedDouble"
+    },
+    {
+      "id": "safe",
+      "name": "Cassaforte in camera",
+      "category": "security",
+      "icon": "Lock"
+    },
+    {
+      "id": "microwave",
+      "name": "Forno a microonde",
+      "category": "kitchen",
+      "icon": "Zap"
+    },
+    {
+      "id": "fridge",
+      "name": "Frigorifero e congelatore",
+      "category": "kitchen",
+      "icon": "Zap"
+    },
+    {
+      "id": "crib",
+      "name": "Culla disponibile su richiesta",
+      "category": "comfort",
+      "icon": "BedDouble"
+    },
+    {
+      "id": "tennis",
+      "name": "Racchette da tennis su richiesta",
+      "category": "outdoor",
+      "icon": "Sun"
+    }
   ],
   "images": {
-    "hero": "/images/hero-sardegna.jpg",
+    "hero": "/images/federico-di-dio-photography-wN_kQGos-CA-unsplash.jpg",
     "gallery": [
       {
         "id": 1,
@@ -189,16 +279,43 @@
     "minimumNights": 3,
     "weekendSurcharge": 1.1,
     "seasonalPricing": [
-      { "season": "Bassa stagione", "months": [1, 2, 3, 11, 12], "price": 80 },
-      { "season": "Media stagione", "months": [4, 5, 6, 9, 10], "price": 110 },
-      { "season": "Alta stagione", "months": [7, 8], "price": 160 }
+      {
+        "season": "Bassa stagione",
+        "months": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ],
+        "price": 80
+      },
+      {
+        "season": "Media stagione",
+        "months": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "price": 110
+      },
+      {
+        "season": "Alta stagione",
+        "months": [
+          7,
+          8
+        ],
+        "price": 160
+      }
     ]
   },
   "host": {
-    "name": "Il tuo host",
+    "name": "Claudio",
     "firstName": "Host",
     "lastName": "",
-    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+    "avatar": "/images/616394406_10239981964397809_6318302125901867114_n.jpg",
     "description": "Benvenuti a Casa Charlie! Siamo felici di condividere questo angolo di paradiso con voi. Casa Charlie è situata a Costa Rei, uno dei tratti di costa più belli della Sardegna, a soli 300 metri dalla spiaggia. Siamo sempre disponibili per consigli su spiagge, ristoranti e gite in barca per scoprire questo meraviglioso territorio. Vi aspettiamo!",
     "rating": 4.97,
     "reviewCount": 86,
@@ -206,7 +323,10 @@
     "memberSince": "2019",
     "responseRate": "100%",
     "responseTime": "entro un'ora",
-    "languages": ["Italiano", "Inglese"]
+    "languages": [
+      "Italiano",
+      "Inglese"
+    ]
   },
   "reviews": [
     {
@@ -270,19 +390,19 @@
         "name": "Spiaggia di Rei Marina",
         "distance": "300 metri a piedi",
         "description": "La spiaggia di fronte a Casa Charlie: amplissima, sabbia bianca e finissima, mare cristallino e dolcemente degradante. Ideale per famiglie con bambini.",
-        "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+        "image": "/images/marina rei.jpg"
       },
       {
         "name": "Cala Pira & Cala Sinzias",
         "distance": "Gita in gommone verso sud",
         "description": "Calette meravigliose raggiungibili via mare con servizio noleggio gommoni disponibile in loco.",
-        "image": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=80"
+        "image": "/images/cala pira cala sinzias.jpeg"
       },
       {
         "name": "Isola di Serpentara & Capo Carbonara",
         "distance": "Gita in gommone",
         "description": "L'isola di Serpentara, Punta Molentis, Capo Carbonara e l'Isola dei Cavoli: un percorso marino da sogno.",
-        "image": "https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=80"
+        "image": "/images/punta molentis.jpg"
       }
     ],
     "experiences": [
@@ -328,7 +448,13 @@
   "seo": {
     "title": "Casa Charlie – Vista mare a Costa Rei, Sardegna | 300m dalla spiaggia",
     "description": "Affitta Casa Charlie a Costa Rei: appartamento con spettacolare vista mare, terrazzo con BBQ, a soli 300 metri dalla spiaggia di sabbia bianca. Ideale per famiglie. IT111042C2000U1503",
-    "keywords": ["affitto Costa Rei", "casa vacanze Sardegna", "Costa Rei vista mare", "appartamento spiaggia Sardegna", "Rei Marina affitto"],
+    "keywords": [
+      "affitto Costa Rei",
+      "casa vacanze Sardegna",
+      "Costa Rei vista mare",
+      "appartamento spiaggia Sardegna",
+      "Rei Marina affitto"
+    ],
     "ogImage": "/images/converted-files/6785676a-7846-4c02-a73b-9fc76657c0bd_converted.jpg"
   }
 }

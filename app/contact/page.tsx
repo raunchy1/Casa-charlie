@@ -31,7 +31,7 @@ export default function ContactPage() {
       <section className="pt-32 pb-16 bg-white border-b border-sand-dark">
         <div className="container-luxury">
           <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Scrivici</p>
-          <h1 className="font-serif text-display-lg text-ocean mb-4">Contatti</h1>
+          <h1 className="font-serif text-2xl sm:text-display-lg text-ocean mb-4">Contatti</h1>
           <p className="text-stone max-w-lg text-sm leading-relaxed">
             Hai domande su Casa Charlie o vuoi organizzare una prenotazione? Siamo felici di sentirti.
           </p>

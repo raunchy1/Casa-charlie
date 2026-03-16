@@ -20,7 +20,7 @@ const config: Config = {
         stone: '#8C8070',
       },
       fontFamily: {
-        serif: ['Playfair Display', 'Georgia', 'Times New Roman', 'serif'],
+        serif: ['Canela', 'Playfair Display', 'Georgia', 'Times New Roman', 'serif'],
         sans: ['Inter', 'Helvetica Neue', 'system-ui', 'sans-serif'],
       },
       fontSize: {
