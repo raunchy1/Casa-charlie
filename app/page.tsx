@@ -10,14 +10,14 @@ import BookingWidget from '@/components/BookingWidget'
 import listingData from '@/data/listingData.json'
 
 const highlights = [
-  { icon: BedDouble, label: `${listingData.rooms.bedrooms} Bedrooms` },
-  { icon: Bath, label: `${listingData.rooms.bathrooms} Bathrooms` },
-  { icon: Users, label: `Up to ${listingData.rooms.maxGuests} guests` },
-  { icon: Waves, label: 'Private Pool' },
-  { icon: Eye, label: 'Sea Views' },
-  { icon: Wifi, label: 'Fast WiFi' },
-  { icon: Wind, label: 'Air Conditioning' },
-  { icon: Sun, label: 'Private Terrace' },
+  { icon: BedDouble, label: `${listingData.rooms.bedrooms} Camere` },
+  { icon: Bath, label: `${listingData.rooms.bathrooms} Bagno` },
+  { icon: Users, label: `Fino a ${listingData.rooms.maxGuests} ospiti` },
+  { icon: Waves, label: '300m dalla spiaggia' },
+  { icon: Eye, label: 'Vista mare' },
+  { icon: Wifi, label: 'WiFi dedicato' },
+  { icon: Wind, label: 'Aria condizionata' },
+  { icon: Sun, label: 'Terrazzo con BBQ' },
 ]
 
 export default function HomePage() {
@@ -31,19 +31,19 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Porto Cervo, Sardinia</p>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Costa Rei, Sardegna</p>
               <h2 className="font-serif text-display-md lg:text-display-lg text-ocean mb-6 text-balance">
-                Where the Mediterranean<br />meets quiet luxury
+                La tua vacanza<br />all'insegna della tranquillità
               </h2>
               <div className="divider" />
               <p className="text-stone leading-relaxed mb-6">
                 {listingData.description.short}
               </p>
               <p className="text-stone leading-relaxed mb-10 text-sm">
-                Three bedrooms, a private infinity pool, and views that make every meal feel like an occasion. This is Sardinia the way it should be experienced — unhurried, beautiful, entirely yours.
+                Due camere, terrazzo con BBQ e vista mare spettacolare. A 300 metri la spiaggia di sabbia bianca di Rei Marina. La Sardegna come si deve vivere: lenta, bella, tutta per te.
               </p>
               <Link href="/villa" className="btn-primary">
-                Discover the Villa
+                Scopri la villa
               </Link>
             </div>
 
@@ -92,11 +92,11 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="flex items-end justify-between mb-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">The space</p>
-              <h2 className="font-serif text-display-md text-ocean">A villa to remember</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">Gli spazi</p>
+              <h2 className="font-serif text-display-md text-ocean">Una casa da ricordare</h2>
             </div>
             <Link href="/gallery" className="btn-ghost hidden sm:flex text-sm">
-              Full Gallery →
+              Galleria completa →
             </Link>
           </div>
 
@@ -104,7 +104,7 @@ export default function HomePage() {
 
           <div className="mt-6 sm:hidden">
             <Link href="/gallery" className="btn-outline w-full text-center">
-              View All Photos
+              Vedi tutte le foto
             </Link>
           </div>
         </div>
@@ -147,9 +147,9 @@ export default function HomePage() {
             </div>
 
             <div className="text-sand">
-              <p className="text-xs font-medium tracking-widest uppercase text-sand/50 mb-4">The Villa</p>
+              <p className="text-xs font-medium tracking-widest uppercase text-sand/50 mb-4">La Casa</p>
               <h2 className="font-serif text-display-md text-sand mb-6">
-                Designed for the art of living slowly
+                Pensata per vivere lentamente
               </h2>
               <div className="w-12 h-px bg-sunset mb-8" />
               <p className="text-sand/70 leading-relaxed mb-6 text-sm">
@@ -160,10 +160,10 @@ export default function HomePage() {
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link href="/villa" className="inline-flex items-center justify-center px-6 py-3 bg-white text-ocean text-xs font-medium tracking-widest uppercase hover:bg-sand transition-colors duration-200">
-                  Explore the Villa
+                  Scopri la casa
                 </Link>
                 <Link href="/amenities" className="inline-flex items-center justify-center px-6 py-3 border border-sand/30 text-sand text-xs font-medium tracking-widest uppercase hover:border-sand hover:bg-sand/10 transition-colors duration-200">
-                  View Amenities
+                  Tutti i servizi
                 </Link>
               </div>
             </div>
@@ -176,14 +176,14 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">What&apos;s included</p>
-              <h2 className="font-serif text-display-md text-ocean mb-6">Everything you need</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
+              <h2 className="font-serif text-display-md text-ocean mb-6">Tutto quello che ti serve</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed mb-8">
-                Casa Charlie is equipped with everything to make your stay effortless — from high-speed WiFi to premium linens, a professional espresso machine to outdoor BBQ.
+                Casa Charlie è dotata di tutto il necessario per una vacanza perfetta: WiFi dedicato, aria condizionata, cucina completamente attrezzata, BBQ sul terrazzo, lenzuola e asciugamani inclusi.
               </p>
               <Link href="/amenities" className="btn-primary">
-                All Amenities
+                Tutti i servizi
               </Link>
             </div>
 
@@ -206,9 +206,9 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="flex items-end justify-between mb-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">Guest reviews</p>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">Recensioni degli ospiti</p>
               <h2 className="font-serif text-display-md text-ocean">
-                What our guests say
+                Cosa dicono i nostri ospiti
               </h2>
               <div className="flex items-center gap-3 mt-4">
                 <div className="flex gap-0.5">
@@ -231,7 +231,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="btn-outline"
             >
-              Read All Reviews on Airbnb
+              Leggi tutte le recensioni su Airbnb
             </a>
           </div>
         </div>
@@ -242,11 +242,11 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Your host</p>
-              <h2 className="font-serif text-display-md text-ocean mb-6">Meet Marco</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Il tuo host</p>
+              <h2 className="font-serif text-display-md text-ocean mb-6">Chi siamo</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed">
-                A native Sardinian with a deep love for his island, Marco has been welcoming guests to Casa Charlie for years. His local knowledge and warm hospitality are part of what makes every stay here exceptional.
+                Benvenuti a Casa Charlie! Siamo sempre disponibili per consigli su spiagge, ristoranti, gite in barca e tutto ciò che rende speciale una vacanza a Costa Rei. La nostra priorità è che vi sentiate a casa.
               </p>
             </div>
             <HostCard />
@@ -259,8 +259,8 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-8">
-              <h2 className="font-serif text-display-sm text-ocean mb-3">Check Availability</h2>
-              <p className="text-stone text-sm">Starting from €{listingData.pricing.basePrice}/night · {listingData.pricing.minimumNights} night minimum</p>
+              <h2 className="font-serif text-display-sm text-ocean mb-3">Verifica disponibilità</h2>
+              <p className="text-stone text-sm">A partire da €{listingData.pricing.basePrice}/notte · minimo {listingData.pricing.minimumNights} notti</p>
             </div>
             <BookingWidget variant="inline" />
           </div>
