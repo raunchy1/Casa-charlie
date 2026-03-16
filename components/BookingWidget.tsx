@@ -32,7 +32,7 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
       <div className="bg-white border border-sand-dark shadow-luxury p-6 sticky top-24">
         <div className="mb-4">
           <span className="font-serif text-2xl text-ocean">€450</span>
-          <span className="text-stone text-sm"> / night</span>
+          <span className="text-stone text-sm"> / notte</span>
         </div>
         <div className="flex items-center gap-1 text-xs text-stone mb-6">
           <span className="text-sunset">★★★★★</span>
@@ -69,12 +69,12 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
               onClick={() => setShowGuestPicker(!showGuestPicker)}
               className="flex items-center justify-between w-full text-sm text-ocean"
             >
-              <span>{guests} {guests === 1 ? 'guest' : 'guests'}</span>
+              <span>{guests} {guests === 1 ? 'ospite' : 'ospiti'}</span>
               <ChevronDown size={14} className={clsx('transition-transform', showGuestPicker && 'rotate-180')} />
             </button>
             {showGuestPicker && (
               <div className="absolute left-0 right-0 top-full z-20 bg-white border border-sand-dark shadow-luxury-lg p-4 flex items-center justify-between">
-                <span className="text-sm text-ocean">Guests (max 6)</span>
+                <span className="text-sm text-ocean">Ospiti (max 4)</span>
                 <div className="flex items-center gap-3">
                   <button
                     onClick={() => setGuests(Math.max(1, guests - 1))}
@@ -95,27 +95,27 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
           onClick={handleSearch}
           className="btn-primary w-full justify-center"
         >
-          Check Availability
+          Verifica disponibilità
         </button>
 
-        <p className="text-xs text-stone text-center mt-3">You won&apos;t be charged yet</p>
+        <p className="text-xs text-stone text-center mt-3">Non ti verrà addebitato nulla ora</p>
 
         {checkIn && checkOut && (
           <div className="mt-4 pt-4 border-t border-sand-dark space-y-2 text-sm">
             <div className="flex justify-between text-stone">
-              <span>€450 × {Math.max(1, Math.ceil((new Date(checkOut).getTime() - new Date(checkIn).getTime()) / 86400000))} nights</span>
+              <span>€450 × {Math.max(1, Math.ceil((new Date(checkOut).getTime() - new Date(checkIn).getTime()) / 86400000))} notti</span>
               <span>€{450 * Math.max(1, Math.ceil((new Date(checkOut).getTime() - new Date(checkIn).getTime()) / 86400000))}</span>
             </div>
             <div className="flex justify-between text-stone">
-              <span>Cleaning fee</span>
+              <span>Pulizie finali</span>
               <span>€120</span>
             </div>
             <div className="flex justify-between text-stone">
-              <span>Service fee</span>
+              <span>Spese di servizio</span>
               <span>€45</span>
             </div>
             <div className="flex justify-between font-medium text-ocean pt-2 border-t border-sand-dark">
-              <span>Total</span>
+              <span>Totale</span>
               <span>€{450 * Math.max(1, Math.ceil((new Date(checkOut).getTime() - new Date(checkIn).getTime()) / 86400000)) + 165}</span>
             </div>
           </div>
@@ -177,12 +177,12 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
         )}>
           <Users size={16} className="text-sunset flex-shrink-0" />
           <div className="flex-1">
-            <label className="text-xs font-medium tracking-widest uppercase text-stone block">Guests</label>
+            <label className="text-xs font-medium tracking-widest uppercase text-stone block">Ospiti</label>
             <button
               onClick={() => setShowGuestPicker(!showGuestPicker)}
               className="flex items-center gap-2 text-sm text-ocean mt-0.5"
             >
-              <span>{guests} {guests === 1 ? 'guest' : 'guests'}</span>
+              <span>{guests} {guests === 1 ? 'ospite' : 'ospiti'}</span>
               <ChevronDown size={12} className={clsx('transition-transform', showGuestPicker && 'rotate-180')} />
             </button>
           </div>
@@ -190,8 +190,8 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
             <div className="absolute left-0 top-full mt-2 z-20 bg-white border border-sand-dark shadow-luxury-lg p-5 min-w-[200px]">
               <div className="flex items-center justify-between gap-6">
                 <div>
-                  <p className="text-sm font-medium text-ocean">Guests</p>
-                  <p className="text-xs text-stone">Max 6</p>
+                  <p className="text-sm font-medium text-ocean">Ospiti</p>
+                  <p className="text-xs text-stone">Max 4</p>
                 </div>
                 <div className="flex items-center gap-3">
                   <button
@@ -216,7 +216,7 @@ export default function BookingWidget({ variant = 'inline' }: BookingWidgetProps
             className="bg-ocean text-sand hover:bg-ocean-light transition-colors duration-200 flex items-center gap-2 px-6 py-3 text-xs font-medium tracking-widest uppercase whitespace-nowrap"
           >
             <Search size={14} />
-            <span>Check Availability</span>
+            <span>Verifica disponibilità</span>
           </button>
         </div>
       </div>

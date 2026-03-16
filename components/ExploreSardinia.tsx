@@ -20,11 +20,11 @@ export default function ExploreSardinia() {
       <div>
         <div className="flex items-center justify-between mb-8">
           <div>
-            <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Nearby</p>
-            <h3 className="font-serif text-display-sm text-ocean">Sardinia&apos;s Finest Beaches</h3>
+            <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Nelle vicinanze</p>
+            <h3 className="font-serif text-display-sm text-ocean">Le spiagge più belle</h3>
           </div>
           <Link href="/explore#beaches" className="hidden sm:block btn-ghost text-xs">
-            View All →
+            Vedi tutte →
           </Link>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -53,8 +53,8 @@ export default function ExploreSardinia() {
       {/* Experiences */}
       <div>
         <div className="mb-8">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Discover</p>
-          <h3 className="font-serif text-display-sm text-ocean">Local Experiences</h3>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Scopri</p>
+          <h3 className="font-serif text-display-sm text-ocean">Esperienze locali</h3>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {experiences.map((exp) => {
@@ -78,8 +78,8 @@ export default function ExploreSardinia() {
       {/* Restaurants */}
       <div>
         <div className="mb-8">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Eat & Drink</p>
-          <h3 className="font-serif text-display-sm text-ocean">Recommended Restaurants</h3>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Mangia & Bevi</p>
+          <h3 className="font-serif text-display-sm text-ocean">Ristoranti consigliati</h3>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {restaurants.map((restaurant, i) => (

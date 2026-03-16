@@ -49,17 +49,17 @@ export default function Hero() {
         <div className="flex items-center justify-center gap-8 text-white/70 text-xs tracking-widest uppercase mb-12 animate-fade-up animate-delay-300">
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.bedrooms}</span>
-            <span>Bedrooms</span>
+            <span>Camere</span>
           </div>
           <div className="w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.bathrooms}</span>
-            <span>Bathrooms</span>
+            <span>Bagno</span>
           </div>
           <div className="w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.maxGuests}</span>
-            <span>Guests</span>
+            <span>Ospiti</span>
           </div>
           <div className="w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
@@ -80,7 +80,7 @@ export default function Hero() {
         className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-white/60 hover:text-white transition-colors duration-200 group"
         aria-label="Scroll down"
       >
-        <span className="text-xs tracking-widest uppercase">Discover</span>
+        <span className="text-xs tracking-widest uppercase">Scopri</span>
         <ChevronDown size={18} className="animate-bounce" />
       </button>
     </section>

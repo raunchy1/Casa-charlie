@@ -7,8 +7,8 @@ import { CalendarDays, Users, ChevronLeft, ChevronRight, Info } from 'lucide-rea
 import clsx from 'clsx'
 import listingData from '@/data/listingData.json'
 
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
-  'July', 'August', 'September', 'October', 'November', 'December']
+const MONTHS = ['Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno',
+  'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre']
 
 // Simulated booked ranges (for demo)
 const BOOKED_RANGES = [
@@ -159,7 +159,7 @@ function AvailabilityContent() {
 
   const formatDate = (date: Date | null) => {
     if (!date) return '—'
-    return date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+    return date.toLocaleDateString('it-IT', { day: 'numeric', month: 'short', year: 'numeric' })
   }
 
   return (
@@ -167,8 +167,8 @@ function AvailabilityContent() {
       {/* Header */}
       <div className="bg-white border-b border-sand-dark">
         <div className="container-luxury py-12">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Plan your stay</p>
-          <h1 className="font-serif text-display-lg text-ocean">Check Availability</h1>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Pianifica il soggiorno</p>
+          <h1 className="font-serif text-display-lg text-ocean">Verifica disponibilità</h1>
         </div>
       </div>
 
@@ -191,7 +191,7 @@ function AvailabilityContent() {
 
             {/* Day headers */}
             <div className="grid grid-cols-7 mb-2">
-              {['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].map(d => (
+              {['Lu', 'Ma', 'Me', 'Gi', 'Ve', 'Sa', 'Do'].map(d => (
                 <div key={d} className="text-center text-xs font-medium text-stone py-2">{d}</div>
               ))}
             </div>
@@ -205,22 +205,22 @@ function AvailabilityContent() {
             <div className="flex items-center gap-6 mt-6 text-xs text-stone">
               <div className="flex items-center gap-2">
                 <div className="w-4 h-4 bg-ocean" />
-                <span>Selected</span>
+                <span>Selezionato</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-4 h-4 bg-ocean/10" />
-                <span>Your stay</span>
+                <span>Il tuo soggiorno</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-4 h-4 bg-sand-dark" />
-                <span>Unavailable</span>
+                <span>Non disponibile</span>
               </div>
             </div>
 
             <div className="mt-6 p-4 bg-white border border-sand-dark flex items-start gap-3">
               <Info size={16} className="text-ocean flex-shrink-0 mt-0.5" />
               <p className="text-xs text-stone">
-                This calendar shows indicative availability. Confirmed availability and exact pricing will be shown after booking. Minimum stay: {listingData.pricing.minimumNights} nights.
+                Questo calendario mostra la disponibilità indicativa. La disponibilità confermata e il prezzo esatto verranno comunicati dopo la prenotazione. Soggiorno minimo: {listingData.pricing.minimumNights} notti.
               </p>
             </div>
           </div>
@@ -228,27 +228,27 @@ function AvailabilityContent() {
           {/* Summary */}
           <div>
             <div className="bg-white border border-sand-dark p-6 sticky top-24">
-              <h3 className="font-serif text-xl text-ocean mb-6">Your Stay</h3>
+              <h3 className="font-serif text-xl text-ocean mb-6">Il tuo soggiorno</h3>
 
               <div className="space-y-4 mb-6">
                 <div className="p-4 border border-sand-dark">
                   <div className="flex items-center gap-2 mb-1">
                     <CalendarDays size={14} className="text-sunset" />
-                    <span className="text-xs font-medium tracking-widest uppercase text-stone">Check-in</span>
+                    <span className="text-xs font-medium tracking-widest uppercase text-stone">Arrivo</span>
                   </div>
                   <p className="text-sm text-ocean">{formatDate(checkIn)}</p>
                 </div>
                 <div className="p-4 border border-sand-dark">
                   <div className="flex items-center gap-2 mb-1">
                     <CalendarDays size={14} className="text-sunset" />
-                    <span className="text-xs font-medium tracking-widest uppercase text-stone">Check-out</span>
+                    <span className="text-xs font-medium tracking-widest uppercase text-stone">Partenza</span>
                   </div>
                   <p className="text-sm text-ocean">{formatDate(checkOut)}</p>
                 </div>
                 <div className="p-4 border border-sand-dark">
                   <div className="flex items-center gap-2 mb-2">
                     <Users size={14} className="text-sunset" />
-                    <span className="text-xs font-medium tracking-widest uppercase text-stone">Guests</span>
+                    <span className="text-xs font-medium tracking-widest uppercase text-stone">Ospiti</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <button
@@ -267,19 +267,19 @@ function AvailabilityContent() {
               {nights >= listingData.pricing.minimumNights && (
                 <div className="border-t border-sand-dark pt-4 mb-6 space-y-2 text-sm">
                   <div className="flex justify-between text-stone">
-                    <span>€{seasonPrice} × {nights} nights</span>
+                    <span>€{seasonPrice} × {nights} notti</span>
                     <span>€{subtotal}</span>
                   </div>
                   <div className="flex justify-between text-stone">
-                    <span>Cleaning fee</span>
+                    <span>Pulizie finali</span>
                     <span>€{listingData.pricing.cleaningFee}</span>
                   </div>
                   <div className="flex justify-between text-stone">
-                    <span>Service fee</span>
+                    <span>Spese di servizio</span>
                     <span>€{listingData.pricing.serviceFee}</span>
                   </div>
                   <div className="flex justify-between font-medium text-ocean pt-2 border-t border-sand-dark">
-                    <span>Total</span>
+                    <span>Totale</span>
                     <span>€{total}</span>
                   </div>
                 </div>
@@ -287,7 +287,7 @@ function AvailabilityContent() {
 
               {nights > 0 && nights < listingData.pricing.minimumNights && (
                 <p className="text-xs text-red-500 mb-4 flex items-center gap-1">
-                  <Info size={12} /> Minimum {listingData.pricing.minimumNights} nights required
+                  <Info size={12} /> Minimo {listingData.pricing.minimumNights} notti richieste
                 </p>
               )}
 
@@ -296,21 +296,21 @@ function AvailabilityContent() {
                   href={`/book?checkIn=${checkIn.toISOString().split('T')[0]}&checkOut=${checkOut.toISOString().split('T')[0]}&guests=${guests}`}
                   className="btn-primary w-full justify-center"
                 >
-                  Continue to Book
+                  Continua con la prenotazione
                 </Link>
               ) : (
                 <button
                   disabled
                   className="w-full py-3 bg-sand-dark text-stone text-xs font-medium tracking-widest uppercase cursor-not-allowed"
                 >
-                  {!checkIn ? 'Select check-in date' : !checkOut ? 'Select check-out date' : 'Minimum 3 nights'}
+                  {!checkIn ? 'Seleziona data di arrivo' : !checkOut ? 'Seleziona data di partenza' : 'Minimo 3 notti'}
                 </button>
               )}
 
-              <p className="text-xs text-stone text-center mt-3">You won&apos;t be charged yet</p>
+              <p className="text-xs text-stone text-center mt-3">Non ti verrà addebitato nulla ora</p>
 
               <div className="mt-4 pt-4 border-t border-sand-dark text-center">
-                <p className="text-xs text-stone mb-2">Or book via</p>
+                <p className="text-xs text-stone mb-2">O prenota su</p>
                 <a
                   href={listingData.airbnbUrl}
                   target="_blank"
@@ -330,7 +330,7 @@ function AvailabilityContent() {
 
 export default function AvailabilityPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen pt-24 flex items-center justify-center text-stone">Loading...</div>}>
+    <Suspense fallback={<div className="min-h-screen pt-24 flex items-center justify-center text-stone">Caricamento...</div>}>
       <AvailabilityContent />
     </Suspense>
   )

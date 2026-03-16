@@ -7,13 +7,13 @@ import { Menu, X } from 'lucide-react'
 import clsx from 'clsx'
 
 const navLinks = [
-  { label: 'The Villa', href: '/villa' },
-  { label: 'Gallery', href: '/gallery' },
-  { label: 'Amenities', href: '/amenities' },
-  { label: 'Explore', href: '/explore' },
-  { label: 'Reviews', href: '/#reviews' },
-  { label: 'Book', href: '/book' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'La Casa', href: '/villa' },
+  { label: 'Galleria', href: '/gallery' },
+  { label: 'Servizi', href: '/amenities' },
+  { label: 'Esplora', href: '/explore' },
+  { label: 'Recensioni', href: '/#reviews' },
+  { label: 'Prenota', href: '/book' },
+  { label: 'Contatti', href: '/contact' },
 ]
 
 export default function Navbar() {
@@ -96,7 +96,7 @@ export default function Navbar() {
                     : 'bg-ocean text-sand hover:bg-ocean-light'
                 )}
               >
-                Book Now
+                Prenota ora
               </Link>
 
               <button
@@ -150,7 +150,7 @@ export default function Navbar() {
               href="/book"
               className="btn-primary w-full text-center"
             >
-              Book Your Stay
+              Prenota il tuo soggiorno
             </Link>
           </div>
         </div>

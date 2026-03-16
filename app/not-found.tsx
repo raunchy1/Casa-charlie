@@ -5,12 +5,12 @@ export default function NotFound() {
     <div className="min-h-screen bg-sand flex items-center justify-center">
       <div className="container-luxury py-24 text-center max-w-lg">
         <p className="font-serif text-8xl text-ocean/10 mb-4">404</p>
-        <h1 className="font-serif text-display-sm text-ocean mb-4">Page not found</h1>
+        <h1 className="font-serif text-display-sm text-ocean mb-4">Pagina non trovata</h1>
         <p className="text-stone text-sm mb-8">
-          The page you&apos;re looking for doesn&apos;t exist. Perhaps you&apos;d like to explore the villa instead.
+          La pagina che cerchi non esiste. Forse vorresti esplorare la villa invece.
         </p>
         <Link href="/" className="btn-primary">
-          Back to Home
+          Torna alla home
         </Link>
       </div>
     </div>

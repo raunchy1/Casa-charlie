@@ -5,8 +5,8 @@ import CTASection from '@/components/CTASection'
 import listingData from '@/data/listingData.json'
 
 export const metadata: Metadata = {
-  title: 'Amenities',
-  description: 'Every amenity included at Casa Charlie — private pool, high-speed WiFi, espresso machine, air conditioning, and much more.',
+  title: 'Servizi',
+  description: 'Tutti i servizi inclusi a Casa Charlie — WiFi dedicato, macchina del caffè, aria condizionata, BBQ sul terrazzo e molto altro.',
 }
 
 export default function AmenitiesPage() {
@@ -15,10 +15,10 @@ export default function AmenitiesPage() {
       {/* Header */}
       <section className="pt-32 pb-16 bg-white border-b border-sand-dark">
         <div className="container-luxury">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">What&apos;s included</p>
-          <h1 className="font-serif text-display-lg text-ocean mb-4">Amenities</h1>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
+          <h1 className="font-serif text-display-lg text-ocean mb-4">Servizi</h1>
           <p className="text-stone max-w-xl text-sm leading-relaxed">
-            Casa Charlie is fully equipped for a seamless, luxurious stay. From the private pool to the espresso machine, every detail has been considered.
+            Casa Charlie è completamente attrezzata per un soggiorno confortevole e senza pensieri. Dal terrazzo con BBQ alla macchina del caffè, ogni dettaglio è stato curato.
           </p>
         </div>
       </section>
@@ -35,44 +35,44 @@ export default function AmenitiesPage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Policies</p>
-              <h2 className="font-serif text-display-sm text-ocean mb-6">House Rules</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Regole</p>
+              <h2 className="font-serif text-display-sm text-ocean mb-6">Regole della casa</h2>
             </div>
             <div className="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-sm font-medium text-ocean mb-3">Check-in / Check-out</h3>
                 <ul className="space-y-2 text-sm text-stone">
-                  <li>Check-in: 3:00 PM – 8:00 PM</li>
-                  <li>Check-out: by 11:00 AM</li>
-                  <li>Self check-in with key box</li>
-                  <li>Early/late check-in available on request</li>
+                  <li>Check-in: dalle 15:00 alle 20:00</li>
+                  <li>Check-out: entro le 11:00</li>
+                  <li>Check-in autonomo con cassetta chiavi</li>
+                  <li>Check-in anticipato/posticipato su richiesta</li>
                 </ul>
               </div>
               <div>
-                <h3 className="text-sm font-medium text-ocean mb-3">During your stay</h3>
+                <h3 className="text-sm font-medium text-ocean mb-3">Durante il soggiorno</h3>
                 <ul className="space-y-2 text-sm text-stone">
-                  <li>No smoking indoors</li>
-                  <li>No parties or events</li>
-                  <li>Pets welcome (on request)</li>
-                  <li>Quiet hours: 10 PM – 8 AM</li>
+                  <li>Non si fuma in casa</li>
+                  <li>Niente feste o eventi</li>
+                  <li>Animali domestici non ammessi</li>
+                  <li>Silenzio: dalle 22:00 alle 08:00</li>
                 </ul>
               </div>
               <div>
-                <h3 className="text-sm font-medium text-ocean mb-3">Included in your stay</h3>
+                <h3 className="text-sm font-medium text-ocean mb-3">Incluso nel soggiorno</h3>
                 <ul className="space-y-2 text-sm text-stone">
-                  <li>Bed linen and towels</li>
-                  <li>Pool towels</li>
-                  <li>Welcome kit with local provisions</li>
-                  <li>Restaurant recommendations guide</li>
+                  <li>Lenzuola e asciugamani</li>
+                  <li>Pulizie settimanali su richiesta</li>
+                  <li>Culla disponibile su richiesta</li>
+                  <li>Racchette da tennis su richiesta</li>
                 </ul>
               </div>
               <div>
-                <h3 className="text-sm font-medium text-ocean mb-3">Cancellation</h3>
+                <h3 className="text-sm font-medium text-ocean mb-3">Cancellazione</h3>
                 <ul className="space-y-2 text-sm text-stone">
-                  <li>Flexible cancellation up to 7 days before arrival</li>
-                  <li>50% refund up to 3 days before</li>
-                  <li>No refund within 3 days of arrival</li>
-                  <li>Travel insurance recommended</li>
+                  <li>Cancellazione flessibile fino a 7 giorni prima</li>
+                  <li>Rimborso 50% fino a 3 giorni prima</li>
+                  <li>Nessun rimborso entro 3 giorni dall&apos;arrivo</li>
+                  <li>Assicurazione viaggio consigliata</li>
                 </ul>
               </div>
             </div>
@@ -85,14 +85,14 @@ export default function AmenitiesPage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Pricing</p>
-              <h2 className="font-serif text-display-sm text-ocean mb-6">Rates & Fees</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Prezzi</p>
+              <h2 className="font-serif text-display-sm text-ocean mb-6">Tariffe</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed mb-8">
-                Rates vary by season. All prices are in Euros and include final cleaning. No hidden fees.
+                Le tariffe variano in base alla stagione. Tutti i prezzi sono in Euro e includono le pulizie finali. Nessun costo nascosto.
               </p>
               <Link href="/book" className="btn-primary">
-                Book Your Dates
+                Prenota le tue date
               </Link>
             </div>
             <div className="space-y-4">
@@ -101,27 +101,27 @@ export default function AmenitiesPage() {
                   <div>
                     <p className="font-medium text-ocean text-sm">{season.season}</p>
                     <p className="text-xs text-stone mt-0.5">
-                      {season.months.map(m => new Date(2024, m - 1).toLocaleString('en', { month: 'short' })).join(', ')}
+                      {season.months.map(m => new Date(2024, m - 1).toLocaleString('it', { month: 'short' })).join(', ')}
                     </p>
                   </div>
                   <div className="text-right">
                     <p className="font-serif text-xl text-ocean">€{season.price}</p>
-                    <p className="text-xs text-stone">per night</p>
+                    <p className="text-xs text-stone">per notte</p>
                   </div>
                 </div>
               ))}
               <div className="py-4 px-6 bg-sand-dark border border-sand-dark">
                 <div className="flex justify-between text-sm text-stone">
-                  <span>Cleaning fee</span>
+                  <span>Pulizie finali</span>
                   <span>€{listingData.pricing.cleaningFee}</span>
                 </div>
                 <div className="flex justify-between text-sm text-stone mt-2">
-                  <span>Service fee</span>
+                  <span>Spese di servizio</span>
                   <span>€{listingData.pricing.serviceFee}</span>
                 </div>
                 <div className="flex justify-between text-sm text-ocean font-medium mt-3 pt-3 border-t border-sand">
-                  <span>Minimum stay</span>
-                  <span>{listingData.pricing.minimumNights} nights</span>
+                  <span>Soggiorno minimo</span>
+                  <span>{listingData.pricing.minimumNights} notti</span>
                 </div>
               </div>
             </div>

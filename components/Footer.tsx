@@ -3,30 +3,30 @@ import { Instagram, Facebook, Mail, MapPin, Phone } from 'lucide-react'
 
 const footerLinks = [
   {
-    title: 'The Villa',
+    title: 'La Casa',
     links: [
-      { label: 'Overview', href: '/villa' },
-      { label: 'Gallery', href: '/gallery' },
-      { label: 'Amenities', href: '/amenities' },
-      { label: 'Reviews', href: '/#reviews' },
+      { label: 'Panoramica', href: '/villa' },
+      { label: 'Galleria', href: '/gallery' },
+      { label: 'Servizi', href: '/amenities' },
+      { label: 'Recensioni', href: '/#reviews' },
     ],
   },
   {
-    title: 'Sardinia',
+    title: 'Sardegna',
     links: [
-      { label: 'Explore', href: '/explore' },
-      { label: 'Beaches', href: '/explore#beaches' },
-      { label: 'Experiences', href: '/explore#experiences' },
-      { label: 'Restaurants', href: '/explore#restaurants' },
+      { label: 'Esplora', href: '/explore' },
+      { label: 'Spiagge', href: '/explore#beaches' },
+      { label: 'Esperienze', href: '/explore#experiences' },
+      { label: 'Ristoranti', href: '/explore#restaurants' },
     ],
   },
   {
-    title: 'Bookings',
+    title: 'Prenotazioni',
     links: [
-      { label: 'Check Availability', href: '/availability' },
-      { label: 'Book Direct', href: '/book' },
-      { label: 'Book on Airbnb', href: 'https://www.airbnb.it/rooms/1618165671865799111', external: true },
-      { label: 'Contact', href: '/contact' },
+      { label: 'Verifica disponibilità', href: '/availability' },
+      { label: 'Prenota diretto', href: '/book' },
+      { label: 'Prenota su Airbnb', href: 'https://www.airbnb.it/rooms/1618165671865799111', external: true },
+      { label: 'Contatti', href: '/contact' },
     ],
   },
 ]
@@ -43,13 +43,13 @@ export default function Footer() {
               Casa Charlie
             </Link>
             <p className="text-sand/70 text-sm leading-relaxed max-w-xs mb-8">
-              A luxury Mediterranean villa in Costa Smeralda, Sardinia. Sea views, private pool, and the slow beauty of island life.
+              Vista mare spettacolare a Costa Rei, Sardegna. A 300 metri dalla spiaggia di sabbia bianca, terrazzo con BBQ e la bellezza lenta della vita isolana.
             </p>
 
             <div className="space-y-2 text-sm text-sand/70">
               <div className="flex items-center gap-3">
                 <MapPin size={14} className="text-sunset flex-shrink-0" />
-                <span>Porto Cervo, Costa Smeralda, Sardinia</span>
+                <span>Costa Rei, Sardegna, Italia</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail size={14} className="text-sunset flex-shrink-0" />
@@ -125,18 +125,18 @@ export default function Footer() {
       <div className="border-t border-sand/10">
         <div className="container-luxury py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-sand/40">
-            © {new Date().getFullYear()} Casa Charlie. All rights reserved.
+            © {new Date().getFullYear()} Casa Charlie. Tutti i diritti riservati.
           </p>
           <div className="flex items-center gap-6 text-xs text-sand/40">
             <Link href="/contact" className="hover:text-sand/70 transition-colors">Privacy Policy</Link>
-            <Link href="/contact" className="hover:text-sand/70 transition-colors">Terms of Use</Link>
+            <Link href="/contact" className="hover:text-sand/70 transition-colors">Termini di utilizzo</Link>
             <a
               href="https://www.airbnb.it/rooms/1618165671865799111"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-sand/70 transition-colors"
             >
-              View on Airbnb
+              Vedi su Airbnb
             </a>
           </div>
         </div>

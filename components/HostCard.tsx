@@ -37,7 +37,7 @@ export default function HostCard() {
               </span>
             )}
           </div>
-          <p className="text-sm text-stone mb-4">Host since {host.memberSince} · {host.reviewCount} reviews</p>
+          <p className="text-sm text-stone mb-4">Host dal {host.memberSince} · {host.reviewCount} recensioni</p>
 
           {/* Stats */}
           <div className="grid grid-cols-3 gap-4 mb-6 py-4 border-y border-sand-dark">
@@ -46,15 +46,15 @@ export default function HostCard() {
                 <Star size={14} className="text-sunset fill-sunset" />
                 <span className="text-sm">{host.rating}</span>
               </div>
-              <p className="text-xs text-stone mt-0.5">Rating</p>
+              <p className="text-xs text-stone mt-0.5">Valutazione</p>
             </div>
             <div className="text-center">
               <p className="text-sm font-medium text-ocean">{host.responseRate}</p>
-              <p className="text-xs text-stone mt-0.5">Response rate</p>
+              <p className="text-xs text-stone mt-0.5">Tasso di risposta</p>
             </div>
             <div className="text-center">
               <p className="text-sm font-medium text-ocean">{host.responseTime}</p>
-              <p className="text-xs text-stone mt-0.5">Response time</p>
+              <p className="text-xs text-stone mt-0.5">Tempo di risposta</p>
             </div>
           </div>
 
@@ -65,7 +65,7 @@ export default function HostCard() {
 
           {/* Languages */}
           <p className="text-xs text-stone mb-4">
-            <span className="font-medium text-ocean">Languages: </span>
+            <span className="font-medium text-ocean">Lingue: </span>
             {host.languages.join(', ')}
           </p>
 
@@ -73,20 +73,20 @@ export default function HostCard() {
           <div className="flex flex-wrap gap-4 mb-6">
             <div className="flex items-center gap-2 text-xs text-stone">
               <Shield size={14} className="text-ocean" />
-              <span>Identity verified</span>
+              <span>Identità verificata</span>
             </div>
             <div className="flex items-center gap-2 text-xs text-stone">
               <MessageCircle size={14} className="text-ocean" />
-              <span>Fast responder</span>
+              <span>Risponde velocemente</span>
             </div>
             <div className="flex items-center gap-2 text-xs text-stone">
               <Clock size={14} className="text-ocean" />
-              <span>Responds {host.responseTime}</span>
+              <span>Risponde {host.responseTime}</span>
             </div>
           </div>
 
           <Link href="/contact" className="btn-outline text-sm">
-            Contact Host
+            Contatta l&apos;host
           </Link>
         </div>
       </div>

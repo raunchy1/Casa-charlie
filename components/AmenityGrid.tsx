@@ -25,15 +25,15 @@ interface AmenityGridProps {
 }
 
 const categoryLabels: Record<string, string> = {
-  technology: 'Technology',
+  technology: 'Tecnologia',
   comfort: 'Comfort',
-  outdoor: 'Outdoor',
-  view: 'Views',
-  kitchen: 'Kitchen',
-  transport: 'Transport',
-  laundry: 'Laundry',
-  bathroom: 'Bathroom',
-  security: 'Security',
+  outdoor: 'Esterni',
+  view: 'Vista',
+  kitchen: 'Cucina',
+  transport: 'Trasporti',
+  laundry: 'Lavanderia',
+  bathroom: 'Bagno',
+  security: 'Sicurezza',
 }
 
 export default function AmenityGrid({ amenities, variant = 'grid', showAll = true }: AmenityGridProps) {

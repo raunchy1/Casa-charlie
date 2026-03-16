@@ -8,8 +8,8 @@ import CTASection from '@/components/CTASection'
 import listingData from '@/data/listingData.json'
 
 export const metadata: Metadata = {
-  title: 'The Villa',
-  description: `${listingData.rooms.bedrooms} bedrooms, ${listingData.rooms.bathrooms} bathrooms, private pool and panoramic sea views. Discover every detail of Casa Charlie.`,
+  title: 'La Casa',
+  description: `${listingData.rooms.bedrooms} camere, ${listingData.rooms.bathrooms} bagno, terrazzo con BBQ e vista mare panoramica. Scopri ogni dettaglio di Casa Charlie.`,
 }
 
 export default function VillaPage() {
@@ -43,10 +43,10 @@ export default function VillaPage() {
         <div className="container-luxury">
           <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-sand-dark">
             {[
-              { icon: BedDouble, value: listingData.rooms.bedrooms, label: 'Bedrooms' },
-              { icon: Bath, value: listingData.rooms.bathrooms, label: 'Bathrooms' },
-              { icon: Users, value: listingData.rooms.maxGuests, label: 'Max Guests' },
-              { icon: Waves, value: '1', label: 'Private Pool' },
+              { icon: BedDouble, value: listingData.rooms.bedrooms, label: 'Camere' },
+              { icon: Bath, value: listingData.rooms.bathrooms, label: 'Bagno' },
+              { icon: Users, value: listingData.rooms.maxGuests, label: 'Ospiti max' },
+              { icon: Waves, value: '300m', label: 'Dalla spiaggia' },
             ].map(({ icon: Icon, value, label }) => (
               <div key={label} className="flex items-center gap-4 py-6 px-8">
                 <Icon size={20} className="text-sunset flex-shrink-0" />
@@ -68,8 +68,8 @@ export default function VillaPage() {
             <div className="lg:col-span-2 space-y-12">
               {/* About */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">The Villa</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">About Casa Charlie</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">La Casa</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">Casa Charlie</h2>
                 <div className="divider" />
                 <div className="prose prose-sm text-stone space-y-4">
                   {listingData.description.full.split('\n\n').map((para, i) => (
@@ -80,8 +80,8 @@ export default function VillaPage() {
 
               {/* Bedrooms */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Sleeping arrangements</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Bedrooms</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Sistemazione notte</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">Camere</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   {listingData.rooms.bedroomDetails.map((room) => (
                     <div key={room.name} className="border border-sand-dark p-5">
@@ -89,7 +89,7 @@ export default function VillaPage() {
                         <BedDouble size={16} className="text-sunset" />
                       </div>
                       <h4 className="font-medium text-ocean text-sm mb-1">{room.name}</h4>
-                      <p className="text-xs text-stone mb-2">{room.bedType} bed · Floor {room.floor}</p>
+                      <p className="text-xs text-stone mb-2">{room.bedType} · Piano {room.floor}</p>
                       <p className="text-xs text-stone leading-relaxed">{room.description}</p>
                     </div>
                   ))}
@@ -98,8 +98,8 @@ export default function VillaPage() {
 
               {/* Photos Grid */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">The spaces</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Inside & Outside</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Gli spazi</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">Interno ed esterno</h2>
                 <div className="grid grid-cols-2 gap-3">
                   {listingData.images.gallery.slice(0, 6).map((image) => (
                     <div key={image.id} className="relative aspect-[4/3] overflow-hidden group">
@@ -116,15 +116,15 @@ export default function VillaPage() {
                 </div>
                 <div className="mt-4">
                   <Link href="/gallery" className="btn-outline text-sm">
-                    View Full Gallery →
+                    Galleria completa →
                   </Link>
                 </div>
               </div>
 
               {/* Neighborhood */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Location</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">The Neighborhood</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Posizione</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">Il quartiere</h2>
                 <div className="divider" />
                 <p className="text-stone text-sm leading-relaxed mb-6">{listingData.description.neighborhood}</p>
                 <div className="relative aspect-video bg-sand-dark overflow-hidden">
@@ -136,18 +136,18 @@ export default function VillaPage() {
                   />
                 </div>
                 <p className="text-xs text-stone mt-3">
-                  Exact address provided after booking confirmation.
+                  L&apos;indirizzo esatto viene fornito dopo la conferma della prenotazione.
                 </p>
               </div>
 
               {/* Amenities Preview */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">What&apos;s included</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Amenities</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">Servizi</h2>
                 <AmenityGrid amenities={listingData.amenities} variant="compact" showAll={true} />
                 <div className="mt-6">
                   <Link href="/amenities" className="btn-outline text-sm">
-                    View All Amenities →
+                    Tutti i servizi →
                   </Link>
                 </div>
               </div>
@@ -158,14 +158,14 @@ export default function VillaPage() {
               <BookingWidget variant="sidebar" />
 
               <div className="mt-6 p-4 bg-sand border border-sand-dark text-center">
-                <p className="text-xs text-stone mb-3">Also available via</p>
+                <p className="text-xs text-stone mb-3">Disponibile anche su</p>
                 <a
                   href={listingData.airbnbUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs font-medium tracking-widest uppercase text-ocean hover:text-sunset transition-colors"
                 >
-                  Book on Airbnb →
+                  Prenota su Airbnb →
                 </a>
               </div>
             </div>

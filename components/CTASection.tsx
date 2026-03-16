@@ -13,11 +13,11 @@ interface CTASectionProps {
 
 export default function CTASection({
   image = 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85',
-  title = 'Book Your Sardinian Escape',
-  subtitle = 'Limited availability. Reserve your dates before they\'re gone.',
-  primaryLabel = 'Check Availability',
+  title = 'Prenota la tua fuga in Sardegna',
+  subtitle = 'Disponibilità limitata. Riserva le tue date prima che sia tardi.',
+  primaryLabel = 'Verifica disponibilità',
   primaryHref = '/availability',
-  secondaryLabel = 'Book on Airbnb',
+  secondaryLabel = 'Prenota su Airbnb',
   secondaryHref = 'https://www.airbnb.it/rooms/1618165671865799111',
 }: CTASectionProps) {
   return (
@@ -70,11 +70,11 @@ export default function CTASection({
             <span>4.97 rating</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
-          <span>86 guest reviews</span>
+          <span>86 recensioni</span>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
           <span>Superhost</span>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
-          <span>3 night minimum</span>
+          <span>Minimo 3 notti</span>
         </div>
       </div>
     </section>

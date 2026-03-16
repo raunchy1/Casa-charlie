@@ -4,8 +4,8 @@ import ExploreSardinia from '@/components/ExploreSardinia'
 import CTASection from '@/components/CTASection'
 
 export const metadata: Metadata = {
-  title: 'Explore Sardinia',
-  description: 'Discover Sardinia\'s finest beaches, local experiences, restaurants, and hidden gems near Casa Charlie in Costa Smeralda.',
+  title: 'Esplora la Sardegna',
+  description: 'Scopri le spiagge più belle della Sardegna, esperienze locali, ristoranti e luoghi nascosti vicino a Casa Charlie a Costa Rei.',
 }
 
 export default function ExplorePage() {
@@ -25,10 +25,10 @@ export default function ExplorePage() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
         </div>
         <div className="relative z-10 container-luxury pb-16">
-          <p className="text-xs font-medium tracking-widest uppercase text-white/70 mb-3">Your destination</p>
-          <h1 className="font-serif text-display-lg lg:text-display-xl text-white">Explore Sardinia</h1>
+          <p className="text-xs font-medium tracking-widest uppercase text-white/70 mb-3">La tua destinazione</p>
+          <h1 className="font-serif text-display-lg lg:text-display-xl text-white">Esplora la Sardegna</h1>
           <p className="text-white/80 text-lg mt-2 max-w-lg">
-            Costa Smeralda and beyond — beaches, boats, wine, and wild nature.
+            Costa Rei e dintorni — spiagge, gommoni, mare cristallino e natura selvaggia.
           </p>
         </div>
       </section>
@@ -38,7 +38,7 @@ export default function ExplorePage() {
         <div className="container-luxury">
           <div className="max-w-3xl">
             <p className="text-stone leading-relaxed text-base">
-              Sardinia is not just a destination — it&apos;s a state of mind. The Costa Smeralda combines some of the most spectacular coastline in Europe with a rich inland culture, authentic cuisine, and a pace of life that feels genuinely restorative. Casa Charlie sits at the center of it all, giving you access to world-famous beaches, hidden coves, local vineyards, and ancient ruins — all within a short drive.
+              La Sardegna non è solo una destinazione — è uno stato d&apos;animo. Costa Rei offre alcune delle coste più spettacolari d&apos;Europa, una cultura locale autentica, cucina genuina e un ritmo di vita davvero rigenerante. Casa Charlie è al centro di tutto: spiagge di sabbia bianca, calette nascoste, gite in barca e una natura incontaminata — tutto a portata di mano.
             </p>
           </div>
         </div>
@@ -57,20 +57,20 @@ export default function ExplorePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               {
-                title: 'Getting Here',
-                text: 'Fly into Olbia Costa Smeralda Airport (OLB), 25 minutes from the villa. Car hire is recommended.',
+                title: 'Come arrivare',
+                text: 'Aeroporto di Cagliari-Elmas (CAG), circa 60 minuti dalla casa. Noleggio auto consigliato per massima libertà.',
               },
               {
-                title: 'Best Time to Visit',
-                text: 'May–June and September–October offer perfect weather, fewer crowds, and lower prices. July–August is peak season.',
+                title: 'Periodo migliore',
+                text: 'Maggio–Giugno e Settembre–Ottobre: clima perfetto, meno folla e prezzi più bassi. Luglio–Agosto è l\'alta stagione.',
               },
               {
-                title: 'Getting Around',
-                text: 'A rental car gives you the most freedom. Many beaches are only accessible by a short drive or boat.',
+                title: 'Spostarsi',
+                text: 'A piedi per la spiaggia e i servizi, in auto per esplorare la costa. Noleggio gommoni in loco per le gite in mare.',
               },
               {
-                title: 'Local Currency',
-                text: 'Euro (€). Cards accepted widely, but carry some cash for smaller markets and beach cafés.',
+                title: 'Valuta locale',
+                text: 'Euro (€). Carte accettate ovunque, ma tieni qualche contante per i mercatini e i chioschi in spiaggia.',
               },
             ].map(({ title, text }) => (
               <div key={title}>
@@ -85,8 +85,8 @@ export default function ExplorePage() {
 
       <CTASection
         image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85"
-        title="Your Sardinian adventure starts here"
-        subtitle="Book Casa Charlie and make Costa Smeralda your home base."
+        title="La tua avventura sarda inizia qui"
+        subtitle="Prenota Casa Charlie e fai di Costa Rei la tua base."
       />
     </>
   )

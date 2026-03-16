@@ -12,9 +12,9 @@ export default function ContactPage() {
 
   const validate = () => {
     const errs: Record<string, string> = {}
-    if (!form.name.trim()) errs.name = 'Required'
-    if (!form.email.match(/^[^@]+@[^@]+\.[^@]+$/)) errs.email = 'Valid email required'
-    if (!form.message.trim()) errs.message = 'Required'
+    if (!form.name.trim()) errs.name = 'Campo obbligatorio'
+    if (!form.email.match(/^[^@]+@[^@]+\.[^@]+$/)) errs.email = 'Email valida richiesta'
+    if (!form.message.trim()) errs.message = 'Campo obbligatorio'
     return errs
   }
 
@@ -30,10 +30,10 @@ export default function ContactPage() {
       {/* Header */}
       <section className="pt-32 pb-16 bg-white border-b border-sand-dark">
         <div className="container-luxury">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Get in touch</p>
-          <h1 className="font-serif text-display-lg text-ocean mb-4">Contact</h1>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Scrivici</p>
+          <h1 className="font-serif text-display-lg text-ocean mb-4">Contatti</h1>
           <p className="text-stone max-w-lg text-sm leading-relaxed">
-            Have a question about Casa Charlie or want to arrange a booking? We&apos;d love to hear from you.
+            Hai domande su Casa Charlie o vuoi organizzare una prenotazione? Siamo felici di sentirti.
           </p>
         </div>
       </section>
@@ -45,7 +45,7 @@ export default function ContactPage() {
             <div>
               <div className="space-y-8">
                 <div>
-                  <h3 className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Contact Information</h3>
+                  <h3 className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Informazioni di contatto</h3>
                   <div className="space-y-4">
                     <div className="flex items-start gap-3">
                       <Mail size={16} className="text-sunset mt-0.5 flex-shrink-0" />
@@ -59,7 +59,7 @@ export default function ContactPage() {
                     <div className="flex items-start gap-3">
                       <Phone size={16} className="text-sunset mt-0.5 flex-shrink-0" />
                       <div>
-                        <p className="text-xs text-stone mb-0.5">Phone / WhatsApp</p>
+                        <p className="text-xs text-stone mb-0.5">Telefono / WhatsApp</p>
                         <a href="tel:+39012345678" className="text-sm text-ocean hover:text-sunset transition-colors">
                           +39 012 345 678
                         </a>
@@ -75,7 +75,7 @@ export default function ContactPage() {
                     <div className="flex items-start gap-3">
                       <Clock size={16} className="text-sunset mt-0.5 flex-shrink-0" />
                       <div>
-                        <p className="text-xs text-stone mb-0.5">Response Time</p>
+                        <p className="text-xs text-stone mb-0.5">Tempo di risposta</p>
                         <p className="text-sm text-ocean">{listingData.host.responseTime}</p>
                       </div>
                     </div>
@@ -96,24 +96,24 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-medium text-ocean text-sm">{listingData.host.name}</p>
-                      <p className="text-xs text-stone">Your host · Superhost</p>
+                      <p className="text-xs text-stone">Il tuo host · Superhost</p>
                     </div>
                   </div>
                   <p className="text-xs text-stone leading-relaxed">
-                    Speaks {listingData.host.languages.join(', ')}
+                    Parla {listingData.host.languages.join(', ')}
                   </p>
                 </div>
 
                 {/* Airbnb Link */}
                 <div className="border border-sand-dark p-5 text-center">
-                  <p className="text-xs text-stone mb-3">Ready to book?</p>
+                  <p className="text-xs text-stone mb-3">Pronto a prenotare?</p>
                   <a
                     href={listingData.airbnbUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs font-medium tracking-widest uppercase text-ocean hover:text-sunset transition-colors"
                   >
-                    Book on Airbnb →
+                    Prenota su Airbnb →
                   </a>
                 </div>
               </div>
@@ -126,18 +126,18 @@ export default function ContactPage() {
                   <div className="w-14 h-14 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-5">
                     <Check size={24} className="text-ocean" />
                   </div>
-                  <h3 className="font-serif text-2xl text-ocean mb-3">Message Sent!</h3>
+                  <h3 className="font-serif text-2xl text-ocean mb-3">Messaggio inviato!</h3>
                   <p className="text-stone text-sm">
-                    Thank you, {form.name.split(' ')[0]}. Marco will get back to you {listingData.host.responseTime}.
+                    Grazie, {form.name.split(' ')[0]}. Ti risponderemo {listingData.host.responseTime}.
                   </p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="bg-white border border-sand-dark p-8 space-y-6">
-                  <h2 className="font-serif text-2xl text-ocean mb-2">Send a Message</h2>
+                  <h2 className="font-serif text-2xl text-ocean mb-2">Invia un messaggio</h2>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Your Name *</label>
+                      <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Il tuo nome *</label>
                       <input
                         type="text"
                         value={form.name}
@@ -161,39 +161,39 @@ export default function ContactPage() {
                   </div>
 
                   <div>
-                    <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Subject</label>
+                    <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Oggetto</label>
                     <select
                       value={form.subject}
                       onChange={(e) => setForm(f => ({ ...f, subject: e.target.value }))}
                       className="input-luxury"
                     >
-                      <option value="">Select a topic</option>
-                      <option value="booking">Booking enquiry</option>
-                      <option value="dates">Date availability</option>
-                      <option value="info">Property information</option>
-                      <option value="arrival">Arrival details</option>
-                      <option value="other">Other</option>
+                      <option value="">Seleziona un argomento</option>
+                      <option value="booking">Richiesta prenotazione</option>
+                      <option value="dates">Disponibilità date</option>
+                      <option value="info">Informazioni sulla casa</option>
+                      <option value="arrival">Dettagli arrivo</option>
+                      <option value="other">Altro</option>
                     </select>
                   </div>
 
                   <div>
-                    <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Message *</label>
+                    <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Messaggio *</label>
                     <textarea
                       value={form.message}
                       onChange={(e) => setForm(f => ({ ...f, message: e.target.value }))}
                       className="input-luxury resize-none"
                       rows={6}
-                      placeholder="Tell us about your stay plans, ask questions, or just say hello..."
+                      placeholder="Raccontaci del tuo soggiorno, fai domande, o semplicemente salutaci..."
                     />
                     {errors.message && <p className="text-xs text-red-500 mt-1">{errors.message}</p>}
                   </div>
 
                   <button type="submit" className="btn-primary w-full justify-center py-4">
-                    Send Message
+                    Invia messaggio
                   </button>
 
                   <p className="text-xs text-stone text-center">
-                    We typically respond within {listingData.host.responseTime}. For urgent enquiries, please call or WhatsApp.
+                    Di solito rispondiamo {listingData.host.responseTime}. Per urgenze, chiama o scrivi su WhatsApp.
                   </p>
                 </form>
               )}

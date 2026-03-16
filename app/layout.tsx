@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: listingData.seo.description,
     images: [{ url: listingData.seo.ogImage, width: 1200, height: 630 }],
     type: 'website',
-    locale: 'en_GB',
+    locale: 'it_IT',
     siteName: 'Casa Charlie',
   },
   twitter: {
@@ -37,7 +37,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="it">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
